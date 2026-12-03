@@ -120,6 +120,7 @@ Tracking the week in robotics + AI — news, products, announcements, research b
 ### Embodied AI
 
 - [Embodied AI Paper List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Curated robot-learning models, simulation tools, datasets, and benchmarks.
 
 ### Evaluation
 
